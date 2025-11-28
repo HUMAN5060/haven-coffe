@@ -1,0 +1,86 @@
+body {
+  font-family: "Fugaz One", sans-serif;
+  font-size: 40px;
+  background: linear-gradient(to bottom, #4b2e2e, #f5e6da);
+  color: black;
+}
+
+.logoANDnav {
+  display: flex;
+}
+
+.logoANDnav i {
+  margin-left: 20px;
+  font-size: 120px;
+}
+
+.logoANDnav ul {
+  display: flex;
+  list-style-type: none;
+  gap: 30px;
+  margin-left: 780px;
+  margin-top: 35px;
+}
+
+.logoANDnav a {
+  text-decoration: none;
+  color: black;
+  margin-top: 100px;
+}
+
+.logoANDnav a:hover {
+  color: #eaddca;
+}
+
+h1 {
+  margin-left: 460px;
+}
+
+.profil {
+  width: 200px;
+  margin-left: 650px;
+  border: 5px solid #fff3e6;
+  border-radius: 50%;
+}
+
+p {
+  margin-left: 40px;
+}
+
+h2 {
+  margin-left: 550px;
+}
+
+.img1,
+.img2,
+.img3 {
+  width: 200px;
+  border: 4px solid #fff3e6;
+  border-radius: 50%;
+}
+
+button {
+  background-color: #bc8f8f;
+  font-size: 20px;
+  border-radius: 30%;
+}
+
+.links {
+  display: flex;
+  text-decoration: none;
+  gap: 50px;
+  font-size: 100px;
+  margin-left: 450px;
+}
+
+.links i {
+  color: #4b2e2e;
+}
+
+.links i:hover {
+  color: #c69f9f;
+}
+
+.end {
+  margin-left: 300px;
+}
